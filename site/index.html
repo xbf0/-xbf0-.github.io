@@ -1,0 +1,21 @@
+<!doctype html><html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>无人机样本平台</title><link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script></head>
+<body><main class="workspace">
+<header class="masthead"><h1>无人机样本平台</h1><p>上传巡检原图，查看拍摄时的位置和姿态。</p></header>
+<section class="panel" id="signin"><h2>打开工作台</h2><form id="key-form">
+<label for="key">联调密钥</label><input id="key" type="password" autocomplete="off" required>
+<button>进入工作台</button><p id="auth-status" class="status" aria-live="polite"></p></form></section>
+<div class="columns" id="workspace" hidden>
+<section class="panel intake"><h2>上传原图</h2><form id="upload">
+<label for="photo">照片</label><input id="photo" type="file" accept="image/jpeg,image/png" required>
+<small>JPEG 或 PNG，最大 20 MB</small>
+<label for="device">设备</label><input id="device" maxlength="80">
+<label for="area">拍摄部位</label><input id="area" maxlength="80">
+<label for="note">备注</label><textarea id="note" maxlength="2000" rows="3"></textarea>
+<button>上传并入库</button><p id="upload-status" class="status" aria-live="polite"></p>
+</form></section>
+<section class="panel catalog"><div class="catalog-head"><h2>样本清单</h2><button id="refresh" class="secondary">刷新</button></div>
+<label for="search">查找样本</label><input id="search" type="search" placeholder="按文件名、设备或部位搜索">
+<p id="list-status" class="status" aria-live="polite"></p><ul id="samples" class="samples"></ul>
+</section></div></main></body></html>

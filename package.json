@@ -1,0 +1,1 @@
+{"name":"xooon-uav","private":true,"type":"module","scripts":{"check":"node --check netlify/functions/uav.mjs && node --check site/app.js"},"dependencies":{"@netlify/blobs":"11.1.12"}}
